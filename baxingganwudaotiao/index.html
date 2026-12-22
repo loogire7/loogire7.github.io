@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>性感舞蹈_性感舞蹈课程_性感舞蹈教学与派对表演</title>
+<meta name="description" content="性感舞蹈品牌官方网站，涵盖性感舞蹈课程、性感舞蹈教学、编舞课程、演出与赛事资讯，提供线上视频教学、线下舞蹈工作室预约与专业舞者培养方案。">
+<meta name="keywords" content="性感舞蹈,性感舞蹈课程,性感舞蹈教学,性感舞蹈工作室,性感舞蹈表演">
+<meta name="author" content="绯焰性感舞蹈工作室">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="性感舞蹈_性感舞蹈课程_性感舞蹈教学与派对表演">
+<meta property="og:description" content="性感舞蹈课程与教学，专业导师团队，零基础也可入门，线上线下同步学习。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c2185b;
+  --brand-2:#7b1fa2;
+  --brand-3:#ff5c8a;
+  --ink:#1b1a22;
+  --ink-2:#3a3946;
+  --muted:#6b6a7a;
+  --line:#e6e2ee;
+  --bg:#faf7fb;
+  --card:#ffffff;
+  --gold:#e0a030;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(60,20,70,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem)}
+h3{font-size:clamp(1.1rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.25rem;letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  box-shadow:0 0 0 4px rgba(194,24,91,.12);
+}
+.logo span{background:linear-gradient(120deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent;font-size:1.3rem}
+.menu{display:flex;gap:1.3rem;align-items:center}
+.menu a{
+  font-size:.95rem;color:var(--ink-2);padding:.3rem .1rem;
+  border-bottom:2px solid transparent;transition:.25s;
+}
+.menu a:hover,.menu a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);outline:none}
+.burger{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .6rem;cursor:pointer;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:.2s}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60% 80% at 85% 10%,rgba(194,24,91,.16),transparent 60%),
+    radial-gradient(50% 70% at 10% 90%,rgba(123,31,162,.14),transparent 60%),
+    linear-gradient(180deg,#fdf6fa,#f6f1fb);
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--brand);background:rgba(194,24,91,.09);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);letter-spacing:-.5px}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.08rem);color:var(--muted);max-width:38em}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:.25s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(123,31,162,.25)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(123,31,162,.32)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-media{position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.94);border-radius:14px;padding:.7rem 1rem;
+  font-size:.82rem;color:var(--ink-2);box-shadow:var(--shadow);
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;text-align:center}
+.stat b{display:block;font-size:1.4rem;color:var(--brand)}
+.stat small{color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:44em;margin-bottom:1.8rem}
+.sec-head .k{font-size:.8rem;letter-spacing:.16em;color:var(--brand-2);font-weight:700}
+.sec-head p{color:var(--muted)}
+.alt{background:linear-gradient(180deg,#fff,#fbf7fd)}
+
+/* filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--brand-3);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem}
+.search-box input{border:none;outline:none;font-size:.9rem;padding:.3rem 0;width:13rem;background:transparent;color:var(--ink)}
+.search-box input::placeholder{color:#a5a3b3}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(194,24,91,.3)}
+.card figure{margin:0;overflow:hidden}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{margin:0;color:var(--muted);font-size:.9rem}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.badge{font-size:.75rem;color:var(--brand-2);background:rgba(123,31,162,.1);border-radius:999px;padding:.2rem .6rem}
+.like{
+  display:inline-flex;align-items:center;gap:.35rem;background:none;border:none;
+  cursor:pointer;font-size:.85rem;color:var(--muted);padding:.2rem .4rem;border-radius:8px;transition:.2s;
+}
+.like:hover{color:var(--brand);background:rgba(194,24,91,.08)}
+.like.on{color:var(--brand);font-weight:700}
+.fav{
+  background:none;border:none;cursor:pointer;font-size:.85rem;color:var(--muted);
+  padding:.2rem .4rem;border-radius:8px;transition:.2s;
+}
+.fav:hover{color:var(--gold);background:rgba(224,160,48,.12)}
+.fav.on{color:var(--gold);font-weight:700}
+.empty{grid-column:1/-1;text-align:center;padding:2rem;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* two-col intro */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.list-check{list-style:none;padding:0;margin:1rem 0 0}
+.list-check li{position:relative;padding-left:1.6rem;margin-bottom:.6rem;color:var(--ink-2)}
+.list-check li::before{
+  content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+}
+
+/* timeline / steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.5rem;font-weight:800;color:rgba(194,24,91,.25);display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1rem;margin-bottom:.4rem}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:56em}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ico{transition:.25s;color:var(--brand);flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--muted);font-size:.93rem}
+.faq-a p{padding:0 1.2rem 1rem;margin:0}
+
+/* news */
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:.25s}
+.news-item:hover{border-color:rgba(123,31,162,.35);box-shadow:var(--shadow)}
+.news-item time{font-size:.78rem;color:var(--brand-2);letter-spacing:.06em}
+.news-item h3{font-size:1.02rem;margin:.5rem 0}
+.news-item p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* CTA band */
+.band{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.5rem;align-items:center;
+  box-shadow:0 18px 40px rgba(123,31,162,.28);
+}
+.band h2{color:#fff;margin-bottom:.4rem}
+.band p{color:rgba(255,255,255,.88);margin:0}
+.band .btn{background:#fff;color:var(--brand);border:none}
+.band .btn:hover{transform:translateY(-2px)}
+
+/* footer */
+footer{background:#1b1520;color:#d9d4e2;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer a{color:#bdb6c9;font-size:.88rem;display:block;padding:.18rem 0;transition:.2s}
+footer a:hover{color:#fff}
+footer p{font-size:.88rem;color:#a79fb5}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8e879c;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;border:none;
+  cursor:pointer;font-size:1.05rem;box-shadow:0 8px 20px rgba(123,31,162,.35);
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(27,21,32,.94);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:70;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .boot{order:-1}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr;text-align:left}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:flex-start;gap:0;
+    padding:0 5vw;max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 12px 24px rgba(60,20,70,.08);
+  }
+  .menu.open{max-height:420px;padding:.6rem 5vw 1rem}
+  .menu a{width:100%;padding:.7rem 0;border-bottom:1px solid var(--line)}
+  .stats{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:.8rem;display:inline-block}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"绯焰性感舞蹈工作室",
+  "alternateName":"性感舞蹈",
+  "description":"性感舞蹈品牌官网，提供性感舞蹈课程、性感舞蹈教学、编舞与演出服务。",
+  "url":"https://example.com/",
+  "sameAs":["https://example.com/weibo","https://example.com/douyin"],
+  "address":{"@type":"PostalAddress","addressLocality":"上海市","addressRegion":"上海","addressCountry":"CN"},
+  "contactPoint":{"@type":"ContactPoint","contactType":"课程咨询","telephone":"+86-400-000-0000","availableLanguage":"zh-CN"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="性感舞蹈首页">
+      <span class="dot" aria-hidden="true"></span><span>性感舞蹈</span>
+    </a>
+    <nav class="menu" id="menu" aria-label="主导航">
+      <a href="#courses">课程体系</a>
+      <a href="#method">教学方式</a>
+      <a href="#mentors">导师团队</a>
+      <a href="#stage">舞台与演出</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">预约体验</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">SENSUAL DANCE STUDIO</span>
+        <h1>把<em>性感舞蹈</em>跳成自己的语言</h1>
+        <p class="lead">性感舞蹈不是刻意取悦，而是对身体、节奏与力量的精准表达。绯焰性感舞蹈工作室从站姿、呼吸、重心到眼神与情绪推进，系统拆解性感舞蹈的核心动作语言，让零基础学员也能在三个月内完整跳下一支属于自己的性感舞蹈作品。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#contact">预约免费体验课</a>
+          <a class="btn btn-ghost" href="#courses">查看课程体系</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>9年</b><small>舞蹈教学积累</small></div>
+          <div class="stat"><b>38位</b><small>签约专业导师</small></div>
+          <div class="stat"><b>1.2万+</b><small>累计学员课时</small></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=1200&q=70" alt="性感舞蹈课堂中舞者正在进行身体律动训练" width="1200" height="900" loading="eager">
+        <div class="hero-badge">零基础入门 · 小班制 · 线上线下同步</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="courses">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="k">COURSE SYSTEM</span>
+        <h2>分层递进的性感舞蹈课程体系</h2>
+        <p>从身体觉察到成品舞演绎，性感舞蹈课程按节奏难度与表现强度分为四大阶段。每个阶段都附有明确的动作清单与考核标准，学员可以清楚知道自己在学什么、学到哪一步。点击标签即可筛选适合你的课程。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" id="tags" role="tablist" aria-label="课程标签筛选">
+          <button class="tag active" data-tag="all" role="tab" aria-selected="true">全部课程</button>
+          <button class="tag" data-tag="入门" role="tab" aria-selected="false">入门</button>
+          <button class="tag" data-tag="进阶" role="tab" aria-selected="false">进阶</button>
+          <button class="tag" data-tag="成品舞" role="tab" aria-selected="false">成品舞</button>
+          <button class="tag" data-tag="表演" role="tab" aria-selected="false">表演</button>
+        </div>
+        <div class="search-box">
+          <label for="search" class="sr-only" style="position:absolute;left:-9999px">搜索课程</label>
+          <input id="search" type="search" placeholder="搜索课程关键词，如 气质、椅子舞…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="cards" id="courseList">
+        <article class="card" data-tag="入门" data-key="气场 站姿 零基础 呼吸">
+          <figure><img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=800&q=70" alt="性感舞蹈入门课上学员练习舞台站姿与腿部线条" width="800" height="500" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">入门</span>
+            <h3>性感舞蹈气质与站姿入门</h3>
+            <p>重建身体轴线，练出挺拔的肩背与放松的腰胯，解决含胸驼背与重心不稳，这是所有性感舞蹈动作的地基。</p>
+            <div class="card-meta">
+              <button class="like" data-count="126" type="button" aria-label="点赞">♥ <span>126</span></button>
+              <button class="fav" data-name="性感舞蹈气质与站姿入门" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="入门" data-key="律动 胯部 基础 节奏">
+          <figure><img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=70" alt="性感舞蹈基础律动训练中舞者练习胯部控制" width="800" height="500" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">入门</span>
+            <h3>胯部律动与控制基础</h3>
+            <p>把胯部分解为前顶、侧移、八字与圆胯四组母动作，配合节拍训练，让性感舞蹈的线条干净而有控制力。</p>
+            <div class="card-meta">
+              <button class="like" data-count="98" type="button" aria-label="点赞">♥ <span>98</span></button>
+              <button class="fav" data-name="胯部律动与控制基础" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="进阶" data-key="椅子舞 道具 眼神 情绪">
+          <figure><img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=800&q=70" alt="性感舞蹈椅子舞课程中舞者使用椅子道具完成动作" width="800" height="500" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">进阶</span>
+            <h3>椅子舞：道具与空间感</h3>
+            <p>以椅子为支点建立重心转移，学习上椅、绕椅、倚靠与起身的连贯路径，让道具真正服务于性感舞蹈的叙述。</p>
+            <div class="card-meta">
+              <button class="like" data-count="214" type="button" aria-label="点赞">♥ <span>214</span></button>
+              <button class="fav" data-name="椅子舞：道具与空间感" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="进阶" data-key="力量 核心 爆发 控制">
+          <figure><img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=70" alt="性感舞蹈进阶课程进行核心力量与爆发力训练" width="800" height="500" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">进阶</span>
+            <h3>核心力量与爆发控制</h3>
+            <p>性感舞蹈的高级感来自“收得住”。通过核心抗旋、快速停顿与慢速延伸的对比训练，让动作有呼吸和张力。</p>
+            <div class="card-meta">
+              <button class="like" data-count="156" type="button" aria-label="点赞">♥ <span>156</span></button>
+              <button class="fav" data-name="核心力量与爆发控制" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="成品舞" data-key="成品舞 编舞 舞台 完成度">
+          <figure><img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?auto=format&fit=crop&w=800&q=70" alt="性感舞蹈成品舞排练现场舞者进行队形与走位练习" width="800" height="500" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">成品舞</span>
+            <h3>三分钟成品舞排练</h3>
+            <p>从音乐分析、段落分配到走位与情绪层级设计，完成一首完整性感舞蹈作品的编排与录制，拿到可直接展示的成果。</p>
+            <div class="card-meta">
+              <button class="like" data-count="187" type="button" aria-label="点赞">♥ <span>187</span></button>
+              <button class="fav" data-name="三分钟成品舞排练" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="表演" data-key="演出 镜头 舞台 表现力">
+          <figure><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="性感舞蹈表演者在舞台灯光下完成个人展示" width="800" height="500" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">表演</span>
+            <h3>舞台表现与镜头感特训</h3>
+            <p>面向想参加演出、短视频拍摄与商业活动的学员，训练视线落点、镜头距离判断与现场应变，把性感舞蹈演成气场。</p>
+            <div class="card-meta">
+              <button class="like" data-count="241" type="button" aria-label="点赞">♥ <span>241</span></button>
+              <button class="fav" data-name="舞台表现与镜头感特训" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="成品舞" data-key="双人 配合 编舞 互动">
+          <figure><img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=800&q=70" alt="性感舞蹈双人配合练习中两位舞者同步律动" width="800" height="500" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">成品舞</span>
+            <h3>双人配合与互动编舞</h3>
+            <p>练习托举、牵引与镜像呼应，学会在性感舞蹈中与搭档共享节奏，动作的轻重错位会让画面更有层次。</p>
+            <div class="card-meta">
+              <button class="like" data-count="132" type="button" aria-label="点赞">♥ <span>132</span></button>
+              <button class="fav" data-name="双人配合与互动编舞" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="入门" data-key="形体 柔韧 拉伸 恢复">
+          <figure><img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=800&q=70" alt="性感舞蹈学员在教室中进行柔韧与拉伸训练" width="800" height="500" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">入门</span>
+            <h3>形体柔韧与伤后恢复</h3>
+            <p>针对久坐人群的髋部与胸椎打开序列，兼顾柔韧提升与安全边界，让性感舞蹈练习不伤膝盖和腰部。</p>
+            <div class="card-meta">
+              <button class="like" data-count="88" type="button" aria-label="点赞">♥ <span>88</span></button>
+              <button class="fav" data-name="形体柔韧与伤后恢复" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap split">
+      <div>
+        <div class="sec-head" style="margin-bottom:1rem">
+          <span class="k">HOW WE TEACH</span>
+          <h2>我们如何教一支性感舞蹈</h2>
+          <p>性感舞蹈的学习最怕“只抄动作，不懂逻辑”。我们把每支舞拆成动作、节奏、情绪三条线，先让身体理解，再让作品成型。</p>
+        </div>
+        <p>课堂以八小节为一个循环单元：第一遍只做慢速的轨迹示范，第二遍加入节拍口令，第三遍由学员自行跟做，第四遍进行镜前自查。导师会在每个单元结束后做一次即时纠正，重点检查膝盖是否锁死、腰胯是否代偿、视线是否游离。这样的循环机制能让性感舞蹈的动作在两周内形成肌肉记忆。</p>
+        <ul class="list-check">
+          <li>动作拆解：把模糊的“感觉”翻译成可执行的关节角度与重心位置。</li>
+          <li>节奏贴合：先数拍再跟音乐，避免跟着旋律乱走导致动作拖沓。</li>
+          <li>情绪层级：同一组动作做出疲惫、试探、确信三种状态，训练表现力。</li>
+          <li>镜前复盘：课后提供分段录像，标注需要加强的节点，形成个人练习清单。</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#contact">预约一次课程试听</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1000&q=70" alt="性感舞蹈导师在镜前为学员进行动作纠正与讲解" width="1000" height="800" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="k">LEARNING PATH</span>
+        <h2>从零基础到登台的四个阶段</h2>
+        <p>性感舞蹈的成长路径清晰可见，每个阶段都有可验证的达标动作，避免盲目跟课却看不到进步。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>身体觉察</h3>
+          <p>认识肩、肋、胯、膝四个发力点，建立呼吸与动作的同步，能在慢速音乐下保持重心稳定。</p>
+        </div>
+        <div class="step">
+          <h3>动作语汇</h3>
+          <p>掌握八大基础性感舞蹈元素，能在两拍之内完成启动与停顿，动作幅度做到自己的七成舒适区。</p>
+        </div>
+        <div class="step">
+          <h3>段落编排</h3>
+          <p>学会为音乐做段落切分，理解重复、变奏与留白的分配，独立设计八小节过渡连接。</p>
+        </div>
+        <div class="step">
+          <h3>作品呈现</h3>
+          <p>完成一支三分钟以内的性感舞蹈成品，能在镜前与镜头前保持情绪连贯，并具备临场调整能力。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="mentors">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="k">MENTORS</span>
+        <h2>导师团队：会跳，更会教</h2>
+        <p>我们的性感舞蹈导师全部具备舞台与教学双背景，擅长把舞台经验翻译成学员能练会的具体方法。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="性感舞蹈导师林昭在排练厅做示范动作" width="800" height="500" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">主教 · 入门与形体</span>
+            <h3>林昭</h3>
+            <p>十二年舞蹈教学经验，专注零基础学员的身体开发，主理性感舞蹈入门与形体矫正课程，课堂节奏稳、纠错细。</p>
+            <div class="card-meta">
+              <button class="like" data-count="76" type="button" aria-label="点赞">♥ <span>76</span></button>
+              <button class="fav" data-name="导师林昭" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="性感舞蹈导师苏泠在舞台灯光下完成个人表演" width="800" height="500" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">主教 · 成品舞与编舞</span>
+            <h3>苏泠</h3>
+            <p>独立编舞师，擅长将叙事感融入性感舞蹈作品，负责中高级成品舞编排与舞台走位设计，作品风格细腻而有力量。</p>
+            <div class="card-meta">
+              <button class="like" data-count="103" type="button" aria-label="点赞">♥ <span>103</span></button>
+              <button class="fav" data-name="导师苏泠" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=70" alt="性感舞蹈导师陈野在训练房指导学员核心力量" width="800" height="500" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">特训 · 力量与恢复</span>
+            <h3>陈野</h3>
+            <p>运动康复背景，负责核心力量、爆发控制与伤后恢复训练，为性感舞蹈学员建立安全的身体负荷边界。</p>
+            <div class="card-meta">
+              <button class="like" data-count="64" type="button" aria-label="点赞">♥ <span>64</span></button>
+              <button class="fav" data-name="导师陈野" type="button" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="stage">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="k">STAGE &amp; NEWS</span>
+        <h2>舞台、赛事与近期动态</h2>
+        <p>性感舞蹈不止于教室，我们把学员送上真实舞台，也在持续更新课程与活动安排。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-11-28">2026 / 11 / 28</time>
+          <h3>冬季学员成舞展演开放报名</h3>
+          <p>本次展演设置独舞与双人两个组别，面向完成成品舞阶段的性感舞蹈学员开放，导师将提供两周一对一排练支持，演出后附个人视频剪辑。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-12">2026 / 11 / 12</time>
+          <h3>椅子舞进阶课新增周末上午场</h3>
+          <p>应学员需求，椅子舞进阶课在每周六上午新增一班，便于上班族安排时间。课程仍保持每班不超过十四人，确保动作纠正密度。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026 / 10 / 30</time>
+          <h3>线上跟练库上线分段慢速示范</h3>
+          <p>所有线上性感舞蹈课程增加 0.5 倍速分段示范与动作编号，学员可按编号反复回看，配合课后练习清单使用效果更佳。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-08">2026 / 10 / 08</time>
+          <h3>导师团队完成年度教学法研讨</h3>
+          <p>研讨聚焦零基础学员的常见代偿与心理门槛，形成新版纠错话术库，减少学员在性感舞蹈练习中因自我怀疑而中途放弃的情况。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="k">FAQ</span>
+        <h2>常见问题解答</h2>
+        <p>关于性感舞蹈学习与课程安排的几类高频疑问，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>完全没有舞蹈基础，能学性感舞蹈吗？</span><span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>可以。入门阶段的性感舞蹈课程不要求任何舞蹈经验，前期以站姿、呼吸、重心和基础律动为主，动作幅度会控制在安全范围内。多数零基础学员在学习四到六周后即可跟上完整段落。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>练习性感舞蹈需要提前减重或柔韧很好吗？</span><span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>不需要。性感舞蹈的表现力更多来自控制、节奏与情绪，而非体脂数字或劈叉能力。柔韧会在日常课程中逐步打开，课程配备的拉伸与恢复环节也会保护关节，避免过度训练。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>线上课程和线下课程有什么区别？</span><span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>线下课优势在于导师可以即时上手纠正动作；线上课提供分段慢速示范与回看功能，适合巩固与加练。建议入门阶段以线下为主，进入成品舞阶段后可线上线下搭配使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>一次课程大概多长时间，需要准备什么？</span><span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>常规课为七十五分钟，包含十分钟热身、五十分钟主体训练与十五分钟拉伸放松。请穿着有弹性的贴身运动服，自带一双干净的室内鞋，护膝与水杯按个人习惯准备即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>学习过程中容易受伤吗？</span><span class="ico" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>课程将膝、腰与颈椎的风险控制列为优先项，所有高阶动作前都会教授保护性落地与核心收紧方法。若学员有旧伤或关节问题，可在报名时说明，导师会提供替代动作方案。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>先来跳一支，再决定要不要学</h2>
+          <p>预约一次 60 分钟的免费体验课，导师会现场评估你的身体条件，并给出一份适合的性感舞蹈学习路线建议。咨询入口开放时间：周一至周日 10:00–21:00。</p>
+        </div>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+          <button class="btn" id="bookBtn" type="button">立即预约体验</button>
+          <a class="btn" href="#top" style="background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.5)">回到页面顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>绯焰性感舞蹈工作室</h4>
+        <p>专注性感舞蹈课程研发与教学，提供入门、进阶、成品舞与表演方向的系统训练，兼顾身体安全与表现力提升。</p>
+      </div>
+      <div>
+        <h4>课程导航</h4>
+        <a href="#courses">性感舞蹈课程</a>
+        <a href="#method">性感舞蹈教学方式</a>
+        <a href="#mentors">导师团队</a>
+        <a href="#stage">演出与动态</a>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#contact">预约试听</a>
+        <a href="#top">页面顶部</a>
+        <a href="#stage">活动资讯</a>
+      </div>
+      <div>
+        <h4>联系与到访</h4>
+        <a href="#contact">课程咨询入口</a>
+        <a href="#contact">团体课程合作</a>
+        <a href="#contact">企业活动编排</a>
+        <a href="#contact">线下工作室地址</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 绯焰性感舞蹈工作室 · 性感舞蹈课程与教学</span>
+      <span>本站内容为品牌展示用途，课程安排以实际咨询为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#courseList .card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('#tags .tag'));
+  var searchInput = document.getElementById('search');
+  var list = document.getElementById('courseList');
+  var emptyEl = document.createElement('div');
+  emptyEl.className = 'empty';
+  emptyEl.textContent = '没有找到匹配的课程，试试更换关键词或切换到“全部课程”。';
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOK = currentTag === 'all' || card.getAttribute('data-tag') === currentTag;
+      var text = (card.textContent + ' ' + card.getAttribute('data-key')).toLowerCase();
+      var kwOK = !kw || text.indexOf(kw) !== -1;
+      var show = tagOK && kwOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!emptyEl.parentNode) list.appendChild(emptyEl);
+    } else if(emptyEl.parentNode){
+      emptyEl.parentNode.removeChild(emptyEl);
+    }
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tag.classList.add('active');
+      tag.setAttribute('aria-selected','true');
+      currentTag = tag.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.classList.toggle('on');
+      span.textContent = on ? base + 1 : base;
+      btn.setAttribute('aria-label', on ? '已点赞' : '点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var name = btn.getAttribute('data-name') || '该课程';
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏「' + name + '」' : '已取消收藏「' + name + '」');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = null;
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = null;
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制到剪贴板'); })
+        .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制链接');
+    }
+  });
+
+  /* 预约反馈 */
+  document.getElementById('bookBtn').addEventListener('click', function(){
+    showToast('预约入口已开启，请通过底部联系信息提交体验课申请');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
